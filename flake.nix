@@ -12,6 +12,7 @@
   in {
     devShells.${system}.default = pkgs.mkShell {
       packages = [
+      pkgs.duckdb
         (pkgs.python3.withPackages (python-pkgs: [
           python-pkgs.numpy
           python-pkgs.pandas
@@ -20,7 +21,6 @@
           python-pkgs.requests
         ]))
       ];
-      # ...
     };
   };
 }
